@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sihui (Sophie) Dai</title>
+    <meta name="description" content="Sihui (Sophie) Dai is an applied researcher working on AI safety, automated adversarial evaluation, and robust machine learning.">
+    <meta name="author" content="Sihui (Sophie) Dai">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://dash29.github.io/">
+    <meta property="og:title" content="Sihui (Sophie) Dai">
+    <meta property="og:description" content="Applied researcher working on AI safety, automated adversarial evaluation, and robust machine learning.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dash29.github.io/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Sihui (Sophie) Dai">
+    <meta name="twitter:description" content="Applied researcher working on AI safety, automated adversarial evaluation, and robust machine learning.">
+    <meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#171717" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="wordmark" href="#top" aria-label="Sihui Dai home">Sihui Dai</a>
+        <div class="nav-links">
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+            <span aria-hidden="true">◐</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="intro-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Applied AI safety · adversarial ML · robust systems</p>
+          <h1 id="intro-title">Sihui (Sophie) Dai</h1>
+          <p class="dek">Applied Researcher working on AI safety, automated adversarial evaluation, and robust machine learning.</p>
+          <p>
+            I am an applied researcher working on AI safety, automated adversarial evaluation, and robust machine learning.
+            My current work focuses on developing production safeguards for LLM applications and methods for systematically
+            stress-testing models and defenses. During my Ph.D. at Princeton, I studied robustness to unforeseen, adaptive,
+            and evolving adversaries. I am broadly interested in building AI systems that remain reliable as attacks, models,
+            and deployment environments change.
+          </p>
+          <div class="actions" aria-label="Primary links">
+            <a class="button primary" href="assets/Sihui_Dai_CV.pdf">CV</a>
+            <a class="button" href="mailto:sophiedai98@gmail.com">Email</a>
+            <a class="button" href="https://github.com/dash29" rel="me">GitHub</a>
+          </div>
+        </div>
+        <aside class="status-panel" aria-label="Current focus">
+          <dl>
+            <div>
+              <dt>Current</dt>
+              <dd>Applied Researcher, Capital One</dd>
+            </div>
+            <div>
+              <dt>Education</dt>
+              <dd>Ph.D., Princeton ECE; B.S., Caltech CS</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>LLM safeguards, red teaming, adversarial robustness</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="section" id="research" aria-labelledby="research-title">
+        <div class="section-heading">
+          <p class="section-kicker">Research</p>
+          <h2 id="research-title">Reliable models under changing attacks</h2>
+        </div>
+        <div class="theme-grid">
+          <article class="theme-card">
+            <h3>Automated Adversarial Evaluation</h3>
+            <p>
+              I am interested in scalable red teaming, black-box optimization, adaptive attacks, evaluation infrastructure,
+              and systematic testing of safeguards. I focus on repeatable evaluation methods that help find and
+              measure failures before systems are deployed broadly.
+            </p>
+          </article>
+          <article class="theme-card">
+            <h3>Robustness to Adaptive and Evolving Adversaries</h3>
+            <p>
+              My Ph.D. work studied what happens when a defense is trained for one threat model but faces a different or
+              newly discovered attack at test time. This line of work asks how to measure robustness gaps, how to adapt
+              defended models without forgetting earlier robustness, and how benchmarks can expose brittleness across
+              multiple attack types.
+            </p>
+            <ul class="inline-list" aria-label="Featured robustness papers">
+              <li><a href="https://openreview.net/forum?id=RUip3cD66H">Evolving adversaries</a></li>
+              <li><a href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/392ac56724c133c37d5ea746e52f921f-Abstract-Conference.html">Unforeseen attacks</a></li>
+              <li><a href="https://proceedings.mlr.press/v202/dai23c.html">MultiRobustBench</a></li>
+            </ul>
+          </article>
+          <article class="theme-card">
+            <h3>LLM Safety and Safeguards</h3>
+            <p>
+              My applied work involves production safeguards, data quality, evaluation, synthetic augmentation, and robustness
+              testing for LLM applications. I focus on the research-to-production loop: defining failure modes and improving
+              data and evaluations.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="publications" aria-labelledby="pubs-title">
+        <div class="section-heading">
+          <p class="section-kicker">Publications</p>
+          <h2 id="pubs-title">Selected Publications</h2>
+        </div>
+        <ol class="publication-list selected">
+          <li>
+            <article>
+              <h3><a href="https://openreview.net/forum?id=RUip3cD66H">Adapting to Evolving Adversaries with Regularized Continual Robust Training</a></h3>
+              <p><strong>Sihui Dai</strong>*, Christian Cianfarani*, Arjun Nitin Bhagoji, Vikash Sehwag, Prateek Mittal. ICML 2025.</p>
+              <p class="pub-note">Continual robust training for adapting to newly introduced attack types while preserving robustness to earlier attacks.</p>
+              <p class="pub-links"><a href="https://openreview.net/forum?id=RUip3cD66H">Paper</a> <a href="https://github.com/inspire-group/continual_robust_training">Code</a></p>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3><a href="https://papers.neurips.cc/paper_files/paper/2023/hash/9b867f0e56c4c085ef1cfdad691db5f6-Abstract-Conference.html">Characterizing the Optimal 0-1 Loss for Multi-class Classification with a Test-time Attacker</a></h3>
+              <p><strong>Sihui Dai</strong>*, Wenxin Ding*, Arjun Nitin Bhagoji, Daniel Cullina, Ben Y. Zhao, Haitao Zheng, Prateek Mittal. NeurIPS 2023 Spotlight.</p>
+              <p class="pub-note">A framework for reasoning about optimal robust loss in multi-class classification with a test-time attacker.</p>
+              <p class="pub-links"><a href="https://papers.neurips.cc/paper_files/paper/2023/hash/9b867f0e56c4c085ef1cfdad691db5f6-Abstract-Conference.html">Paper</a></p>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3><a href="https://proceedings.mlr.press/v202/dai23c.html">MultiRobustBench: Benchmarking Robustness Against Multiple Attacks</a></h3>
+              <p><strong>Sihui Dai</strong>, Saeed Mahloujifar, Chong Xiang, Vikash Sehwag, Pin-Yu Chen, Prateek Mittal. ICML 2023.</p>
+              <p class="pub-note">A benchmark and leaderboard for evaluating robustness across multiple attack families and strengths.</p>
+              <p class="pub-links"><a href="https://proceedings.mlr.press/v202/dai23c.html">Paper</a> <a href="https://multirobustbench.github.io/">Project</a></p>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/392ac56724c133c37d5ea746e52f921f-Abstract-Conference.html">Formulating Robustness Against Unforeseen Attacks</a></h3>
+              <p><strong>Sihui Dai</strong>, Saeed Mahloujifar, Prateek Mittal. NeurIPS 2022.</p>
+              <p class="pub-note">Formalizes robustness when the test-time adversary differs from the threat model used during training.</p>
+              <p class="pub-links"><a href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/392ac56724c133c37d5ea746e52f921f-Abstract-Conference.html">Paper</a> <a href="https://github.com/inspire-group/variation-regularization">Code</a></p>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3><a href="https://www.usenix.org/conference/usenixsecurity24/presentation/xiang-chong">PatchCURE: Improving Certifiable Robustness, Model Utility, and Computation Efficiency of Adversarial Patch Defenses</a></h3>
+              <p>Chong Xiang, Tong Wu, <strong>Sihui Dai</strong>, Jonathan Petit, Suman Jana, Prateek Mittal. USENIX Security 2024.</p>
+              <p class="pub-note">Studies certifiable defenses against adversarial patch attacks under utility and efficiency constraints.</p>
+              <p class="pub-links"><a href="https://www.usenix.org/conference/usenixsecurity24/presentation/xiang-chong">Paper</a></p>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3><a href="https://proceedings.mlr.press/v235/das24a.html">Larimar: Large Language Models with Episodic Memory Control</a></h3>
+              <p>Payel Das, Subhajit Chaudhury, Elliot Nelson, Igor Melnyk, Sarathkrishna Swaminathan, <strong>Sihui Dai</strong>, Aurelie Lozano, Georgios Kollias, Vijil Chenthamarakshan, Jiri Navratil, Soham Dan, Pin-Yu Chen. ICML 2024.</p>
+              <p class="pub-note">Memory-augmented LLM architecture for knowledge editing, forgetting, and context generalization.</p>
+              <p class="pub-links"><a href="https://proceedings.mlr.press/v235/das24a.html">Paper</a> <a href="https://github.com/IBM/larimar">Code</a></p>
+            </article>
+          </li>
+        </ol>
+
+        <div class="complete-publications" aria-labelledby="complete-pubs-title">
+          <h2 id="complete-pubs-title">Complete Publication List</h2>
+          <p class="note">* indicates equal contribution where marked in the source CV.</p>
+
+          <h3>Preprints</h3>
+          <ol class="publication-list compact">
+            <li><strong>Decomposing the Delta: What Do Models Actually Learn from Preference Pairs?</strong> Chia-Hsuan Lee, Mingyang Zhou, Renkun Ni, Zelei Cheng, <strong>Sihui Dai</strong>, Supriyo Chakraborty, Shixiong Zhang, Sambit Sahu, William Campbell. Preprint, 2026. <a href="https://arxiv.org/abs/2604.08723">arXiv</a></li>
+            <li><strong>MemReasoner: A Memory-augmented LLM Architecture for Multi-hop Reasoning.</strong> <strong>Sihui Dai</strong>*, Ching-Yun Ko*, Payel Das*, Georgios Kollias, Subhajit Chaudhury, Aurelie Lozano. Preprint, 2024. <a href="https://openreview.net/forum?id=ODcMy97cVZ">OpenReview</a></li>
+            <li><strong>Position: Towards Resilience against Adversarial Examples.</strong> <strong>Sihui Dai</strong>, Chong Xiang, Tong Wu, Prateek Mittal. Preprint, 2024.</li>
+          </ol>
+
+          <h3>Conference Papers</h3>
+          <ol class="publication-list compact">
+            <li><strong>ImReasoner: Improving Memory-based Language Models for Reasoning-in-a-Haystack Tasks.</strong> Ching-Yun Ko, Payel Das, <strong>Sihui Dai</strong>, Georgios Kollias, Subhajit Chaudhury, Aurelie C. Lozano, Pin-Yu Chen. ACL 2026. <a href="https://aclanthology.org/2026.acl-long.26/">Paper</a></li>
+            <li><strong>Adapting to Evolving Adversaries with Regularized Continual Robust Training.</strong> <strong>Sihui Dai</strong>*, Christian Cianfarani*, Arjun Nitin Bhagoji, Vikash Sehwag, Prateek Mittal. ICML 2025. <a href="https://openreview.net/forum?id=RUip3cD66H">Paper</a> <a href="https://github.com/inspire-group/continual_robust_training">Code</a></li>
+            <li><strong>Larimar: Large Language Models with Episodic Memory Control.</strong> Payel Das, Subhajit Chaudhury, Elliot Nelson, Igor Melnyk, Sarathkrishna Swaminathan, <strong>Sihui Dai</strong>, Aurelie Lozano, Georgios Kollias, Vijil Chenthamarakshan, Jiri Navratil, Soham Dan, Pin-Yu Chen. ICML 2024. <a href="https://proceedings.mlr.press/v235/das24a.html">Paper</a> <a href="https://github.com/IBM/larimar">Code</a></li>
+            <li><strong>PatchCURE: Improving Certifiable Robustness, Model Utility, and Computation Efficiency of Adversarial Patch Defenses.</strong> Chong Xiang, Tong Wu, <strong>Sihui Dai</strong>, Jonathan Petit, Suman Jana, Prateek Mittal. USENIX Security 2024. <a href="https://www.usenix.org/conference/usenixsecurity24/presentation/xiang-chong">Paper</a></li>
+            <li><strong>Characterizing the Optimal 0-1 Loss for Multi-class Classification with a Test-time Attacker.</strong> <strong>Sihui Dai</strong>*, Wenxin Ding*, Arjun Nitin Bhagoji, Daniel Cullina, Ben Y. Zhao, Haitao Zheng, Prateek Mittal. NeurIPS 2023 Spotlight. <a href="https://papers.neurips.cc/paper_files/paper/2023/hash/9b867f0e56c4c085ef1cfdad691db5f6-Abstract-Conference.html">Paper</a></li>
+            <li><strong>MultiRobustBench: Benchmarking Robustness Against Multiple Attacks.</strong> <strong>Sihui Dai</strong>, Saeed Mahloujifar, Chong Xiang, Vikash Sehwag, Pin-Yu Chen, Prateek Mittal. ICML 2023. <a href="https://proceedings.mlr.press/v202/dai23c.html">Paper</a> <a href="https://multirobustbench.github.io/">Project</a></li>
+            <li><strong>Formulating Robustness Against Unforeseen Attacks.</strong> <strong>Sihui Dai</strong>, Saeed Mahloujifar, Prateek Mittal. NeurIPS 2022. <a href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/392ac56724c133c37d5ea746e52f921f-Abstract-Conference.html">Paper</a> <a href="https://github.com/inspire-group/variation-regularization">Code</a></li>
+            <li><strong>Robust Learning Meets Generative Models: Can Proxy Distributions Improve Adversarial Robustness?</strong> Vikash Sehwag, Saeed Mahloujifar, Tinashe Handina, <strong>Sihui Dai</strong>, Chong Xiang, Mung Chiang, Prateek Mittal. ICLR 2022. <a href="https://openreview.net/forum?id=WVX0NNVBBkV">Paper</a></li>
+            <li><strong>Neural Networks with Recurrent Generative Feedback.</strong> Yujia Huang, James Gornet, <strong>Sihui Dai</strong>, Zhiding Yu, Tan Nguyen, Doris Y. Tsao, Anima Anandkumar. NeurIPS 2020. <a href="https://papers.nips.cc/paper/2020/hash/0660895c22f8a14eb039bfb9beb0778f-Abstract.html">Paper</a></li>
+          </ol>
+
+          <h3>Workshop Papers</h3>
+          <ol class="publication-list compact">
+            <li><strong>What Do Safety-Aligned LLMs Learn From Mixed Compliance Demonstrations?</strong> <strong>Sihui Dai</strong>, Mann Patel. ICML Hypothesis Testing Workshop, 2026. <a href="https://arxiv.org/abs/2606.20508">arXiv</a></li>
+            <li><strong>Parameterizing Activation Functions for Adversarial Robustness.</strong> <strong>Sihui Dai</strong>, Saeed Mahloujifar, Prateek Mittal. IEEE Deep Learning Security Workshop, 2022. <a href="https://collaborate.princeton.edu/en/publications/parameterizing-activation-functions-for-adversarial-robustness/">Metadata</a></li>
+            <li><strong>Robustness from Perception.</strong> Saeed Mahloujifar, Chong Xiang, Vikash Sehwag, <strong>Sihui Dai</strong>, Prateek Mittal. ICLR Workshop on Security and Safety in Machine Learning Systems, 2021.</li>
+            <li><strong>Multi-task Bayesian Optimization via Gaussian Process Upper Confidence Bound.</strong> <strong>Sihui Dai</strong>, Jialin Song, Yisong Yue. ICML Workshop on Real World Experiment Design and Active Learning, 2020.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading contact-heading">
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title" class="visually-hidden">Contact</h2>
+        </div>
+        <div class="contact-actions" aria-label="Contact links">
+          <a class="icon-link" href="mailto:sophiedai98@gmail.com" aria-label="Email Sophie Dai" title="Email">
+            <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+              <path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 3.2V17h16V8.2l-7.4 5.55a1 1 0 0 1-1.2 0L4 8.2Zm1.35-1.2L12 12l6.65-5H5.35Z"/>
+            </svg>
+          </a>
+          <a class="icon-link" href="https://github.com/dash29" rel="me" aria-label="GitHub profile" title="GitHub">
+            <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+              <path d="M12 .5a12 12 0 0 0-3.8 23.38c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.4 11.4 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.93.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/>
+            </svg>
+          </a>
+          <a class="button compact" href="assets/Sihui_Dai_CV.pdf">CV</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year">2026</span> Sihui (Sophie) Dai.</p>
+    </footer>
+  </body>
+</html>
